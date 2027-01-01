@@ -1,4 +1,4 @@
-FROM ghcr.io/linuxserver/baseimage-alpine-nginx:3.24@sha256:65c31288bca6d8bfe18701366840ad32f453611de04f4dc9734856ac5e72f8f7
+FROM ghcr.io/linuxserver/baseimage-alpine-nginx:3.24@sha256:387b067160269a29b88842863f4b5eae76aede59a6ee179844a25655b5533d00
 
 ARG BUILD_DATE
 ARG VERSION
